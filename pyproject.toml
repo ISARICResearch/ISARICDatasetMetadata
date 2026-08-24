@@ -49,6 +49,10 @@ dependencies = [
 
 [dependency-groups]
 
+docs = [
+    "myst-parser",
+]
+
 [tool.setuptools.packages.find]
 
 [tool.setuptools.dynamic]
