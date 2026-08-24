@@ -51,6 +51,7 @@ dependencies = [
 
 docs = [
     "myst-parser",
+    "furo",
 ]
 
 [tool.setuptools.packages.find]
