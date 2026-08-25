@@ -159,7 +159,7 @@ html_theme_options = {
     },
     "footer_icons": [
         {
-            "name": "ISARICAnalytics@GitHub",
+            "name": "ISARICDatasetMetadata@GitHub",
             "url": "https://github.com/ISARICResearch/ISARICDatasetMetadata",
             "html": """
                 <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 16 16">
