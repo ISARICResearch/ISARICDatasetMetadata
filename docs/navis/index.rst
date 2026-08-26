@@ -1,3 +1,5 @@
+.. _navis-index:
+
 Natural History of Andes Virus Infection (NAVIS) Study Documents
 ================================================================
 
