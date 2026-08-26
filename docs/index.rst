@@ -8,4 +8,4 @@ This is a set of static HTML pages containing information about project dataset 
    :maxdepth: 1
    :caption: Contents:
 
-   navis
+   navis/index
